@@ -14,7 +14,7 @@ A per-user todo app built with [TanStack Start](https://tanstack.com/start), [Ta
 - **Auth.** Managed Better Auth, through a small TanStack Start adapter that ships with the example, and [Better Auth UI](https://better-auth-ui.com)'s shadcn/ui sign-in components.
 - **Errors.** [Sentry](https://sentry.io) reports browser errors and every error the router's error view catches.
 
-It started as Neon's [realtime-tanstack example](https://github.com/neondatabase/examples/tree/main/realtime/with-tanstack). [neon-todo-factory](https://github.com/andrelandgraf/neon-todo-factory) works on this repository: it opens a pull request for each issue, reviews each pull request, and fixes and merges each new Sentry error.
+It started as Neon's [realtime-tanstack example](https://github.com/neondatabase/examples/tree/main/realtime/with-tanstack). [neon-todo-factory](https://github.com/neon-solutions/neon-todo-factory) works on this repository: it opens a pull request for each issue, reviews each pull request, and fixes and merges each new Sentry error.
 
 ## Project structure
 
@@ -56,7 +56,7 @@ my-app/
 ## Get the code
 
 ```bash
-git clone https://github.com/andrelandgraf/neon-todo.git
+git clone https://github.com/neon-solutions/neon-todo.git
 cd neon-todo
 ```
 
